@@ -12,3 +12,4 @@ I am a **Cloud & DevOps Engineer** with 3.5+ years of IT experience at Capgemini
 - **[azure-devops-microservices-cicd](https://github.com):** Multi-stage YAML CI/CD pipelines with path-based triggers, self-hosted Linux agents, and ACR releases.
 - **[aks-gitops-argocd-platform](https://github.com):** Production-style 3-tier microservices deployment on AKS using Helm charts, NGINX Ingress, Key Vault CSI Driver, and ArgoCD.
 - **[azure-finops-compliance-automation](https://github.com):** Event-driven Python Azure Functions triggered by Event Grid to enforce storage security and lifecycle policies.
+
