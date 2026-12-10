@@ -9,7 +9,7 @@ I am a **Cloud & DevOps Engineer** with 3.5+ years of IT experience at Capgemini
 
 #### 📌 Featured Infrastructure & DevOps Repositories
 - **[azure-terraform-multi-env](https://github.com/Nikhil-8888/azure-terraform-multi-env):** Reusable Terraform modules with Azure Storage remote state locking for Dev, QA, and Prod environments.
-- **[azure-devops-microservices-cicd](https://github.com):** Multi-stage YAML CI/CD pipelines with path-based triggers, self-hosted Linux agents, and ACR releases.
-- **[aks-gitops-argocd-platform](https://github.com):** Production-style 3-tier microservices deployment on AKS using Helm charts, NGINX Ingress, Key Vault CSI Driver, and ArgoCD.
-- **[azure-finops-compliance-automation](https://github.com):** Event-driven Python Azure Functions triggered by Event Grid to enforce storage security and lifecycle policies.
+- **[azure-devops-microservices-cicd](https://github.com/Nikhil-8888/azure-devops-microservices-cicd):** Multi-stage YAML CI/CD pipelines with path-based triggers, self-hosted Linux agents, and ACR releases.
+- **[aks-gitops-argocd-platform](https://github.com/Nikhil-8888/aks-gitops-argocd-platform):** Production-style 3-tier microservices deployment on AKS using Helm charts, NGINX Ingress, Key Vault CSI Driver, and ArgoCD.
+- **[azure-finops-compliance-automation](https://github.com/Nikhil-8888/azure-finops-compliance-automation):** Event-driven Python Azure Functions triggered by Event Grid to enforce storage security and lifecycle policies.
 
