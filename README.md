@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Nikhil Sammeta 👋
 
-<!--
-**Nikhil-8888/Nikhil-8888** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Cloud & DevOps Engineer** with 3.5+ years of IT experience at Capgemini, specializing in Microsoft Azure infrastructure, Terraform automation, CI/CD pipelines, and Kubernetes operations.
 
-Here are some ideas to get you started:
+- ☁️ **Certifications:** Microsoft Certified: Azure Administrator Associate (**AZ-104**) & Azure Fundamentals (**AZ-900**)
+- 🛠️ **Core Stack:** Microsoft Azure (AKS, VNet, NSG, App Services, Key Vault, ACR, Storage), Terraform, Azure DevOps (YAML), Docker, Kubernetes, Helm, ArgoCD, Prometheus, Grafana, Linux (RHEL/Ubuntu), Bash & Python
+- 📍 **Location:** Hyderabad, India (Open to Relocation & Remote) | **Immediate Joiner**
+- 📫 **Connect:** [LinkedIn](https://linkedin.com) | nikhilsammeta348@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📌 Featured Infrastructure & DevOps Repositories
+- **[azure-terraform-multi-env](https://github.com):** Reusable Terraform modules with Azure Storage remote state locking for Dev, QA, and Prod environments.
+- **[azure-devops-microservices-cicd](https://github.com):** Multi-stage YAML CI/CD pipelines with path-based triggers, self-hosted Linux agents, and ACR releases.
+- **[aks-gitops-argocd-platform](https://github.com):** Production-style 3-tier microservices deployment on AKS using Helm charts, NGINX Ingress, Key Vault CSI Driver, and ArgoCD.
+- **[azure-finops-compliance-automation](https://github.com):** Event-driven Python Azure Functions triggered by Event Grid to enforce storage security and lifecycle policies.
